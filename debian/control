@@ -1,0 +1,15 @@
+Source: osmo-banc-ciphering
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/ciphering
+Rules-Requires-Root: no
+
+Package: osmo-banc-ciphering
+Architecture: all
+Depends: ${misc:Depends}, bash
+Description: GSM bench module ciphering: the ciphering of the air (A5/0, 1, 3), in one place
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/ciphering.
