@@ -30,17 +30,12 @@ module runs from `/opt/GSM/ciphering` and is in `osmo-operator-full`.
 
 To do: paths and dependencies on the other modules, real `Depends`, commands in `/usr/bin`, the PPA.
 
-## Files (8)
+## Files (3)
 
 | file | in osmo-operator |
 |---|---|
 | `LICENSE` | same path |
 | `README.md` | same path |
-| `patches/osmo-bts-force-rand-toy.patch` | same path |
-| `patches/osmo-hlr-force-rand-toy.patch` | same path |
-| `patches/osmo-msc-force-rand-toy.patch` | same path |
-| `patches/osmocom-bb-force-rand-toy.patch` | same path |
-| `patches/osmocom-bb-osmocon-kc-filter.patch` | same path |
 | `tools/osmo-chiffrement.sh` | same path |
 
 ## Licence
